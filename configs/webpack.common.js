@@ -109,6 +109,11 @@ module.exports = {
                     to: 'static',
                     noErrorOnMissing: true,
                 },
+                {
+                    from: '.well-known',
+                    to: '.well-known',
+                    noErrorOnMissing: true,
+                },
             ],
         }),
         new webpack.ProvidePlugin({

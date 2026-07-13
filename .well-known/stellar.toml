@@ -1,0 +1,134 @@
+# Lunar Exchange - Stellar Network Integration
+# stellar.toml file for SEP-0001 compliance
+# https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0001.md
+
+VERSION = "2.0.0"
+
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+
+# Organization Information
+[DOCUMENTATION]
+ORG_NAME = "Lunar Exchange"
+ORG_DBA = "LunarExchange"
+ORG_URL = "https://lunar-exchange.io"
+ORG_LOGO = "https://lunar-exchange.io/assets/logo.png"
+ORG_DESCRIPTION = "Modern, secure, and intuitive trading platform for the Stellar blockchain network"
+ORG_PHYSICAL_ADDRESS = ""
+ORG_PHYSICAL_ADDRESS_ATTESTATION = ""
+ORG_PHONE_NUMBER = ""
+ORG_PHONE_NUMBER_ATTESTATION = ""
+ORG_KEYBASE = "lunarexchange"
+ORG_TWITTER = "LunarExchange"
+ORG_GITHUB = "frankosakwe"
+ORG_OFFICIAL_EMAIL = "support@lunar-exchange.io"
+ORG_SUPPORT_EMAIL = "support@lunar-exchange.io"
+ORG_LICENSING_AUTHORITY = ""
+ORG_LICENSE_TYPE = "Apache-2.0"
+ORG_LICENSE_NUMBER = ""
+
+# Point of Contact
+[[PRINCIPALS]]
+name = "Lunar Exchange Team"
+email = "team@lunar-exchange.io"
+github = "frankosakwe"
+
+# Application Information
+[[CURRENCIES]]
+code = "LUNAR"
+issuer = ""
+display_decimals = 7
+name = "Lunar Exchange Token"
+desc = "Native token for the Lunar Exchange platform"
+conditions = "Trading pairs and liquidity provision on Lunar Exchange"
+image = "https://lunar-exchange.io/assets/lunar-token.png"
+fixed_number = 0
+max_number = 1000000000
+is_unlimited = false
+is_asset_anchored = false
+anchor_asset_type = "other"
+redemption_instructions = ""
+
+# Validators (if running)
+# [[VALIDATORS]]
+# ALIAS = "lunar-exchange-validator"
+# DISPLAY_NAME = "Lunar Exchange Validator"
+# HOST = "validator.lunar-exchange.io:11625"
+# PUBLIC_KEY = ""
+# HISTORY = "https://history.lunar-exchange.io"
+
+# SEP-0006: Deposit and Withdrawal API
+# [TRANSFER_SERVER]
+# url = "https://api.lunar-exchange.io/transfer"
+
+# SEP-0010: Stellar Web Authentication
+[WEB_AUTH_ENDPOINT]
+endpoint = "https://api.lunar-exchange.io/auth"
+
+# SEP-0012: KYC API
+# [KYC_SERVER]
+# url = "https://api.lunar-exchange.io/kyc"
+
+# SEP-0024: Hosted Deposit and Withdrawal
+# [TRANSFER_SERVER_SEP0024]
+# url = "https://api.lunar-exchange.io/sep24"
+
+# SEP-0031: Cross-Border Payments API
+# [DIRECT_PAYMENT_SERVER]
+# url = "https://api.lunar-exchange.io/sep31"
+
+# SEP-0038: Anchor RFQ API
+# [ANCHOR_QUOTE_SERVER]
+# url = "https://api.lunar-exchange.io/sep38"
+
+# Application Features
+[FEATURES]
+claimable_balances = true
+liquidity_pools = true
+path_payments = true
+order_book_trading = true
+market_making = true
+multi_signature = true
+federation = false
+
+# Supported Wallets
+[SUPPORTED_WALLETS]
+freighter = true
+ledger = true
+trezor = true
+wallet_connect = true
+lobstr = true
+rabet = true
+xbull = true
+
+# Service Information
+[SERVICE_INFO]
+name = "Lunar Exchange"
+type = "dex"
+description = "Decentralized exchange for trading Stellar assets with advanced features"
+url = "https://lunar-exchange.io"
+support_url = "https://lunar-exchange.io/support"
+terms_url = "https://lunar-exchange.io/terms"
+privacy_url = "https://lunar-exchange.io/privacy"
+api_docs_url = "https://api.lunar-exchange.io/docs"
+status_url = "https://status.lunar-exchange.io"
+
+# Available Networks
+[NETWORKS]
+mainnet = true
+testnet = true
+
+# Federation Server (SEP-0002)
+# FEDERATION_SERVER = "https://api.lunar-exchange.io/federation"
+
+# Horizon Endpoints
+[HORIZON]
+mainnet = "https://horizon.stellar.org"
+testnet = "https://horizon-testnet.stellar.org"
+
+# Additional Information
+[ADDITIONAL_INFO]
+github_repo = "https://github.com/frankosakwe/lunar-exchange"
+license = "Apache-2.0"
+version = "1.0.0"
+build_date = "2024"
+environment = "production"

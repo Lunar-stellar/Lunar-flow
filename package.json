@@ -7,10 +7,10 @@
   "private": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/lunarexchange/lunar-exchange.git"
+    "url": "https://github.com/frankosakwe/lunar-exchange.git"
   },
   "bugs": {
-    "url": "https://github.com/lunarexchange/lunar-exchange/issues"
+    "url": "https://github.com/frankosakwe/lunar-exchange/issues"
   },
   "homepage": "https://lunar-exchange.io",
   "keywords": [
