@@ -19,7 +19,7 @@ ORG_PHONE_NUMBER = ""
 ORG_PHONE_NUMBER_ATTESTATION = ""
 ORG_KEYBASE = "lunarexchange"
 ORG_TWITTER = "LunarExchange"
-ORG_GITHUB = "frankosakwe"
+ORG_GITHUB = "Lunar-stellar"
 ORG_OFFICIAL_EMAIL = "support@lunar-exchange.io"
 ORG_SUPPORT_EMAIL = "support@lunar-exchange.io"
 ORG_LICENSING_AUTHORITY = ""
@@ -30,7 +30,7 @@ ORG_LICENSE_NUMBER = ""
 [[PRINCIPALS]]
 name = "Lunar Exchange Team"
 email = "team@lunar-exchange.io"
-github = "frankosakwe"
+github = "Lunar-stellar"
 
 # Application Information
 [[CURRENCIES]]
@@ -127,7 +127,7 @@ testnet = "https://horizon-testnet.stellar.org"
 
 # Additional Information
 [ADDITIONAL_INFO]
-github_repo = "https://github.com/frankosakwe/lunar-exchange"
+github_repo = "https://github.com/Lunar-stellar/Lunar-flow"
 license = "Apache-2.0"
 version = "1.0.0"
 build_date = "2024"

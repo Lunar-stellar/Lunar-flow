@@ -1,9 +1,9 @@
 # 🌙 Lunar Exchange
 
-[![Complete CI](https://github.com/frankosakwe/lunar-exchange/actions/workflows/complete-ci.yml/badge.svg)](https://github.com/frankosakwe/lunar-exchange/actions/workflows/complete-ci.yml)
-[![Frontend CI](https://github.com/frankosakwe/lunar-exchange/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/frankosakwe/lunar-exchange/actions/workflows/frontend-ci.yml)
-[![Deployment](https://github.com/frankosakwe/lunar-exchange/actions/workflows/full-deployment.yml/badge.svg)](https://github.com/frankosakwe/lunar-exchange/actions/workflows/full-deployment.yml)
-[![Monitoring](https://github.com/frankosakwe/lunar-exchange/actions/workflows/monitoring.yml/badge.svg)](https://github.com/frankosakwe/lunar-exchange/actions/workflows/monitoring.yml)
+[![Complete CI](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/complete-ci.yml/badge.svg)](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/complete-ci.yml)
+[![Frontend CI](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/frontend-ci.yml)
+[![Deployment](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/full-deployment.yml/badge.svg)](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/full-deployment.yml)
+[![Monitoring](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/monitoring.yml/badge.svg)](https://github.com/Lunar-stellar/Lunar-flow/actions/workflows/monitoring.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D24-brightgreen)](https://nodejs.org)
 [![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen)](https://github.com/lunarexchange/lunar-exchange)
@@ -80,8 +80,8 @@ lunar-exchange/
 
 ```bash
 # Clone the repository
-git clone https://github.com/frankosakwe/lunar-exchange.git
-cd lunar-exchange
+git clone https://github.com/Lunar-stellar/Lunar-flow.git
+cd Lunar-flow
 
 # Install dependencies
 npm run setup
